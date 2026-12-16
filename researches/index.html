@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Understanding Social Engineering in Pakistani Society Through Four Psychological Frameworks</title>
+<meta name="description" content="Exploratory survey of 22 Pakistani internet users on susceptibility to social engineering, using Dual Process Theory, Interpersonal Deception Theory, Cialdini's principles and Protection Motivation Theory.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,600;1,400&family=Public+Sans:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="layout">
+<nav class="toc" aria-label="Contents">
+  <strong>Contents</strong>
+  <ol>
+    <li><a href="#abstract">Abstract</a></li>
+    <li><a href="#intro">1. Introduction</a></li>
+    <li><a href="#literature">2. Literature review</a></li>
+    <li><a href="#framework">3. Conceptual framework</a></li>
+    <li><a href="#method">4. Methodology</a></li>
+    <li><a href="#results">5. Results</a></li>
+    <li><a href="#discussion">6. Discussion</a></li>
+    <li><a href="#conclusion">7. Conclusion</a></li>
+    <li><a href="#appendix">Appendix</a></li>
+    <li><a href="#references">References</a></li>
+  </ol>
+</nav>
+
+<main>
+<header class="title">
+  <h1>Understanding Social Engineering in Pakistani Society Through Four Psychological Frameworks</h1>
+  <ul class="authors">
+    <li>Kabis Jameel<span>ENR# 01-134251-028</span></li>
+    <li>Shah Jalal Arif<span>ENR# 01-134251-081</span></li>
+    <li>Shaban Ahmed<span>ENR# 01-134251-079</span></li>
+    <li>Sarib Saad<span>ENR# 01-134251-077</span></li>
+    <li>Fahad Ahmed<span>ENR# 01-134251-019</span></li>
+  </ul>
+  <p>Section 4-A, Department of Computer Science, Bahria University E-8, Islamabad, Pakistan</p>
+</header>
+
+<section id="abstract" class="abstract">
+  <h2>Abstract</h2>
+  <p>Social engineering works on people rather than on software. Attackers use phishing, smishing, vishing, impersonation, pretexting and baiting to persuade someone to hand over information, send money or open a door they should have kept shut. Awareness has grown, yet people still fall for these tricks.</p>
+  <p>This study asks why some Pakistani internet users are more susceptible than others, and why some resist. It uses four frameworks: Dual Process Theory (DPT), Interpersonal Deception Theory (IDT), Cialdini's principles of influence and Protection Motivation Theory (PMT). An online questionnaire was completed by 22 adults between 2 and 12 December 2026, mostly students aged 18 to 24. Nine respondents (41%) chose the safe action in all three scam scenarios; 13 chose at least one less safe action.</p>
+  <p>Higher self-rated technological knowledge, analytical checking and perceived severity went with lower susceptibility, and self-efficacy went with more protective behaviour. Intuitive responding showed no association. The sample is far below the 100 to 160 target, several scales had low reliability and no result survives correction for multiple testing, so the findings are exploratory. They are compared with Kiran et al., who studied 1,027 Pakistani university students [3].</p>
+  <p class="keywords"><b>Index terms:</b> social engineering, cybersecurity, Pakistan, Dual Process Theory, Interpersonal Deception Theory, Cialdini's principles, Protection Motivation Theory, phishing, human factors.</p>
+</section>
+
+<div class="stats" aria-label="Key figures">
+  <div><b>22</b>respondents analysed</div>
+  <div><b>41%</b>safe in all three scenarios</div>
+  <div><b>1.50</b>mean susceptibility score (0–6)</div>
+  <div><b>1,027</b>students in Kiran et al. [3]</div>
+</div>
+
+<section id="intro">
+  <h2>1. Introduction</h2>
+  <h3>1.1 Background</h3>
+  <p>People now bank, shop, study and talk through their phones, which gives attackers more places to reach them. Social engineering targets the person instead of the system, playing on trust, emotion and habit. A firewall cannot stop a user reading out a one-time password to a caller who sounds official. Montañez et al. [1] explain these attacks through human cognition, and Wang and Lutchkus [2] show how phishing emails use psychological tactics.</p>
+  <p>In Pakistan, attempts arrive by text message, social media, phone call, online marketplace and messages that appear to come from a bank. Kiran et al. [3] applied PMT to security behaviour among Pakistani university students and found that perceived threat severity, self-efficacy and response efficacy mattered.</p>
+  <h3>1.2 Problem statement</h3>
+  <p>Knowing what phishing is does not guarantee a person will spot it. Attackers lean on urgency, fear, authority, trust, social proof and emotional pressure. Researchers have studied cognition, deception, persuasion and protection mostly one at a time. What is missing is an account of how thinking style, trust, social influence and protective motivation work together. This study takes a first step toward one for Pakistani internet users.</p>
+  <h3>1.3 Aim and objectives</h3>
+  <p>The aim is to investigate which psychological and behavioural factors make Pakistani university students and general internet users more or less susceptible to social engineering. The objectives are to:</p>
+  <ol>
+    <li>Identify the forms of social engineering that matter most to Pakistani internet users.</li>
+    <li>Examine how cognitive decision-making affects susceptibility.</li>
+    <li>Investigate how interpersonal trust and deceptive communication shape responses.</li>
+    <li>Analyse how persuasion and social influence affect decisions.</li>
+    <li>Examine how threat perception, self-efficacy and protective motivation affect resistance.</li>
+    <li>Compare susceptibility and protective behaviour between students and other internet users.</li>
+    <li>Combine the four frameworks into one account of social engineering.</li>
+  </ol>
+  <h3>1.4 Research questions</h3>
+  <ol>
+    <li>Which forms of social engineering matter most to Pakistani internet users?</li>
+    <li>How does cognitive decision-making affect susceptibility?</li>
+    <li>How do interpersonal trust and deceptive communication affect responses?</li>
+    <li>How well do Cialdini's principles explain the persuasion used in social engineering?</li>
+    <li>What affects a person's motivation and ability to protect themselves?</li>
+    <li>Do students and other internet users differ in susceptibility and protective behaviour?</li>
+    <li>How well can the four frameworks together explain susceptibility and resistance?</li>
+  </ol>
+  <h3>1.5 Hypotheses</h3>
+  <ul>
+    <li><b>H1 (DPT):</b> Greater reliance on fast, intuitive decisions goes with higher susceptibility.</li>
+    <li><b>H2 (DPT):</b> More analytical evaluation of suspicious messages goes with lower susceptibility.</li>
+    <li><b>H3 (IDT):</b> Higher credibility and trust given to digital communication goes with higher susceptibility, especially without verification.</li>
+    <li><b>H4 (Cialdini):</b> Stronger response to cues such as authority, scarcity and social proof goes with higher susceptibility.</li>
+    <li><b>H5 (PMT):</b> Higher perceived severity and vulnerability go with higher protective motivation.</li>
+    <li><b>H6 (PMT):</b> Higher self-efficacy and response efficacy go with more protective behaviour.</li>
+    <li><b>H7 (PMT):</b> Higher perceived response costs go with less protective behaviour.</li>
+    <li><b>H8 (demographic):</b> Susceptibility and protective behaviour differ between students and other internet users.</li>
+  </ul>
+  <h3>1.6 Scope</h3>
+  <p>The study covers adult Pakistani internet users, mainly university students and general users. It addresses the psychological and behavioural side of social engineering, not the technical construction of attacks, and is limited to the four frameworks. Self-reported data describe what people say they perceive and do, not how they behave under a real attack.</p>
+</section>
+
+<section id="literature">
+  <h2>2. Literature review</h2>
+  <h3>2.1 Social engineering</h3>
+  <p>Social engineering is the manipulation of people into actions or disclosures that compromise security. It works through trust, authority, fear, curiosity and emotion. The main techniques are:</p>
+  <ul>
+    <li><b>Phishing:</b> fraudulent electronic messages that try to extract information or prompt an unsafe action.</li>
+    <li><b>Smishing:</b> phishing carried out by SMS.</li>
+    <li><b>Vishing:</b> deception over the telephone.</li>
+    <li><b>Impersonation:</b> posing as a trusted person or organisation.</li>
+    <li><b>Pretexting:</b> inventing a scenario to obtain information or cooperation.</li>
+    <li><b>Baiting:</b> offering something attractive to lure someone into an unsafe action.</li>
+  </ul>
+  <p>Montañez et al. [1] show how attackers exploit the way people process information; Wang and Lutchkus [2] show that phishing emails depend on psychological influence at least as much as on technical tricks. Recent work has also taken up social engineering in Pakistan [12], [13].</p>
+  <h3>2.2 Social engineering and cybersecurity in Pakistan</h3>
+  <p>Kiran et al. [3] provide the most substantial local evidence used here. They surveyed students from seven Pakistani universities between April and December 2022 and analysed 1,027 responses, tested PMT for computer and smartphone security behaviour, and used structural equation modelling and three machine learning algorithms. Their subject was general security behaviour, not susceptibility to social engineering; that gap is where the present study sits. Khan et al. [4], [5] add context on risky security behaviour and smartphone security among Pakistani students.</p>
+  <h3>2.3 Dual Process Theory (DPT)</h3>
+  <p>DPT describes two modes of thinking [6]. System 1 is fast, intuitive and takes little effort; System 2 is slow, analytical and effortful. Most replies to messages and calls happen in System 1, which leaves people exposed to deception. A message saying a bank account will be suspended today is designed to draw a reply before anyone stops to check.</p>
+  <h3>2.4 Interpersonal Deception Theory (IDT)</h3>
+  <p>Buller and Burgoon [7] describe deception as something that happens between people: the sender manages what they say to seem honest, the receiver reads the sender, and each adjusts as the exchange continues. Attackers pose as bank staff, officials, employers, relatives or support agents and build credibility before asking for anything. Vrij et al. [8] review lie detection research, though their focus on nonverbal cues does not directly measure online susceptibility.</p>
+  <h3>2.5 Cialdini's principles of influence</h3>
+  <div class="table-wrap"><table>
+    <caption>Table I. Cialdini's principles in social engineering [9]</caption>
+    <thead><tr><th>Principle</th><th>How an attacker might use it</th></tr></thead>
+    <tbody>
+      <tr><td>Reciprocity</td><td>Offering help or a small favour, then asking for details</td></tr>
+      <tr><td>Commitment and consistency</td><td>Securing a small agreement before a larger request</td></tr>
+      <tr><td>Social proof</td><td>Fabricated testimonials or claims that others have already responded</td></tr>
+      <tr><td>Authority</td><td>Posing as a bank, government body, university or employer</td></tr>
+      <tr><td>Liking</td><td>Imitating a friend or building friendly rapport</td></tr>
+      <tr><td>Scarcity</td><td>Inventing deadlines or offers that supposedly end soon</td></tr>
+    </tbody></table></div>
+  <h3>2.6 Protection Motivation Theory (PMT)</h3>
+  <p>Rogers [10] proposed PMT to explain how people respond to threatening information. In <i>threat appraisal</i> a person asks how serious the consequences would be (perceived severity) and how likely they are to be affected (perceived vulnerability). In <i>coping appraisal</i> the person asks whether a protective action works (response efficacy), whether they can perform it (self-efficacy) and what it would cost (response cost). Floyd et al. [11] support its wide use in a meta-analysis.</p>
+  <h3>2.7 Research gap</h3>
+  <p>Existing work covers cognition [1], psychological tactics [2], deception [7], influence [9] and protection motivation [3], [10], [11], but rarely combines them. This study offers a combined, Pakistan-focused test of them with new survey data.</p>
+</section>
+
+<section id="framework">
+  <h2>3. Conceptual framework</h2>
+  <p>DPT covers how people process information, IDT how credibility and trust work when someone is lying, Cialdini's principles what pushes people to comply, and PMT how people judge a threat and decide to protect themselves.</p>
+  <div class="table-wrap"><table>
+    <caption>Table II. Variables of the conceptual framework</caption>
+    <thead><tr><th>Theory</th><th>Independent variables</th><th>Main outcome</th></tr></thead>
+    <tbody>
+      <tr><td>DPT</td><td>Intuitive decisions, analytical evaluation, verification</td><td>Susceptibility</td></tr>
+      <tr><td>IDT</td><td>Perceived credibility, interpersonal trust, familiarity or perceived identity</td><td>Susceptibility</td></tr>
+      <tr><td>Cialdini</td><td>Authority, scarcity, social proof, reciprocity, liking, commitment and consistency</td><td>Susceptibility</td></tr>
+      <tr><td>PMT</td><td>Severity, vulnerability, response efficacy, self-efficacy, response cost</td><td>Protective motivation and behaviour</td></tr>
+    </tbody></table></div>
+  <p>Age, gender, education, student status, occupation, internet use, digital experience and earlier exposure to scams were proposed as control variables; the survey collected only age, status and self-rated technological knowledge. A single scam can involve all four frameworks: a bank-like message carries authority, which builds trust, while an urgent warning pushes toward a quick reply without verification. These relationships are proposals to be tested, not assumptions.</p>
+</section>
+
+<section id="method">
+  <h2>4. Methodology</h2>
+  <h3>4.1 Design, population and sample</h3>
+  <p>The study is quantitative and cross-sectional, using an online questionnaire. The findings of Kiran et al. [3] are secondary evidence, reported separately. The population is Pakistani internet users aged 18 or over. Sampling was non-probability; the target was 100 to 160 responses, 22 were received between 2 and 12 December 2026, and all 22 were analysed.</p>
+  <h3>4.2 Instrument</h3>
+  <ul>
+    <li><b>Background:</b> age group, current status, self-rated technological knowledge.</li>
+    <li><b>Attitudes and habits:</b> 16 five-point items (Strongly Disagree = 1 to Strongly Agree = 5).</li>
+    <li><b>Scenarios:</b> a university account email, an investment advertisement and a request for a verification code, each asking what the respondent would most likely do.</li>
+    <li><b>Experience:</b> whether the respondent had encountered a suspected attempt.</li>
+  </ul>
+  <p>The responses analysed contain no names or email addresses.</p>
+  <h3>4.3 Measures</h3>
+  <p>Items were grouped at the analysis stage. No item measured IDT trust or credibility, or PMT response efficacy or response cost, and only three of Cialdini's six principles were covered.</p>
+  <div class="table-wrap"><table>
+    <caption>Table III. Composite measures</caption>
+    <thead><tr><th>Measure</th><th>Items</th><th class="num">α</th></tr></thead>
+    <tbody>
+      <tr><td>Intuitive responding (clicking without examining; reacting immediately)</td><td>Q11, Q13</td><td class="num">0.85</td></tr>
+      <tr><td>Analytical checking (attention to inconsistencies; second channel; time to evaluate)</td><td>Q9, Q10, Q12</td><td class="num">0.33</td></tr>
+      <tr><td>Influence cues (authority; social proof; scarcity)</td><td>Q5–Q7</td><td class="num">0.53</td></tr>
+      <tr><td>Self-efficacy (recognising and protecting)</td><td>Q2, Q8, Q16</td><td class="num">0.72</td></tr>
+      <tr><td>Perceived severity</td><td>Q14</td><td class="num">–</td></tr>
+      <tr><td>Perceived vulnerability</td><td>Q15</td><td class="num">–</td></tr>
+    </tbody></table></div>
+  <figure>
+    <img src="images/fig1_cronbach_alpha.png" alt="Bar chart of Cronbach's alpha: intuitive responding 0.85, analytical checking 0.33, influence cues 0.53, self-efficacy 0.72, with a 0.70 benchmark line.">
+    <figcaption><b>Fig. 1.</b> Internal consistency (Cronbach's α) of the multi-item composite measures in Table III. Single-item measures have no α. The dashed line marks the conventional 0.70 benchmark.</figcaption>
+  </figure>
+  <p>Analytical checking also served as the measure of self-reported protective behaviour. Each scenario answer was scored 0 for a safe action, 1 for an action that keeps the person engaged and 2 for an unsafe action. The sum (0 to 6) is the susceptibility score.</p>
+  <h3>4.4 Data analysis</h3>
+  <p>Analysis used descriptive statistics, Cronbach's alpha, Spearman rank correlations and Mann–Whitney U tests, computed in Python. Factor analysis and multiple regression were not run because 22 responses cannot support them. Two checks were added: excluding one respondent who gave the same answer to all 16 items, and scoring only clearly unsafe actions.</p>
+</section>
+
+<section id="results">
+  <h2>5. Results and findings</h2>
+  <h3>5.1 Respondents</h3>
+  <div class="table-wrap"><table>
+    <caption>Table IV. Survey respondents (n = 22)</caption>
+    <thead><tr><th>Characteristic</th><th>Group</th><th class="num">Count</th><th class="num">Share</th></tr></thead>
+    <tbody>
+      <tr><td>Age</td><td>18–24</td><td class="num">18</td><td class="num">82%</td></tr>
+      <tr><td></td><td>25–34</td><td class="num">3</td><td class="num">14%</td></tr>
+      <tr><td></td><td>35–44</td><td class="num">1</td><td class="num">5%</td></tr>
+      <tr><td>Status</td><td>Student</td><td class="num">17</td><td class="num">77%</td></tr>
+      <tr><td></td><td>Employed</td><td class="num">3</td><td class="num">14%</td></tr>
+      <tr><td></td><td>Unemployed</td><td class="num">2</td><td class="num">9%</td></tr>
+      <tr><td>Tech knowledge</td><td>1 (lowest used)</td><td class="num">1</td><td class="num">5%</td></tr>
+      <tr><td></td><td>2</td><td class="num">5</td><td class="num">23%</td></tr>
+      <tr><td></td><td>3</td><td class="num">12</td><td class="num">55%</td></tr>
+      <tr><td></td><td>4</td><td class="num">4</td><td class="num">18%</td></tr>
+    </tbody></table></div>
+  <figure>
+    <img src="images/fig2_respondents.png" alt="Three bar charts: age group, current status and self-rated technological knowledge of the 22 respondents.">
+    <figcaption><b>Fig. 2.</b> Survey respondents in Table IV (frequency, n = 22). Self-rated technological knowledge is an independent variable in Table VII.</figcaption>
+  </figure>
+
+  <h3>5.2 Attitudes and habits</h3>
+  <div class="table-wrap"><table>
+    <caption>Table V. Item results (n = 22; scale 1–5)</caption>
+    <thead><tr><th>Item (shortened)</th><th class="num">Mean</th><th class="num">SD</th><th class="num">Agree</th></tr></thead>
+    <tbody>
+      <tr><td>Q1 Familiar with social engineering</td><td class="num">3.59</td><td class="num">0.91</td><td class="num">14</td></tr>
+      <tr><td>Q2 Can recognise suspicious messages</td><td class="num">3.73</td><td class="num">0.55</td><td class="num">15</td></tr>
+      <tr><td>Q3 Understand how attackers manipulate</td><td class="num">3.91</td><td class="num">0.75</td><td class="num">19</td></tr>
+      <tr><td>Q4 Know how to verify a request</td><td class="num">3.68</td><td class="num">0.84</td><td class="num">14</td></tr>
+      <tr><td>Q5 Follow requests from authority</td><td class="num">3.45</td><td class="num">0.86</td><td class="num">13</td></tr>
+      <tr><td>Q6 Trust what many others use</td><td class="num">3.55</td><td class="num">0.67</td><td class="num">12</td></tr>
+      <tr><td>Q7 Feel pressure from expiring offers</td><td class="num">2.77</td><td class="num">1.15</td><td class="num">6</td></tr>
+      <tr><td>Q8 Can tell when someone is deceiving</td><td class="num">3.91</td><td class="num">0.75</td><td class="num">17</td></tr>
+      <tr><td>Q9 Notice inconsistencies</td><td class="num">3.82</td><td class="num">0.73</td><td class="num">16</td></tr>
+      <tr><td>Q10 Verify through another channel</td><td class="num">3.36</td><td class="num">1.09</td><td class="num">11</td></tr>
+      <tr><td>Q11 Sometimes click without examining</td><td class="num">3.00</td><td class="num">1.23</td><td class="num">10</td></tr>
+      <tr><td>Q12 Take time to evaluate</td><td class="num">3.73</td><td class="num">0.88</td><td class="num">14</td></tr>
+      <tr><td>Q13 React immediately to urgency</td><td class="num">2.77</td><td class="num">0.97</td><td class="num">7</td></tr>
+      <tr><td>Q14 Consequences can be serious</td><td class="num">4.18</td><td class="num">0.91</td><td class="num">19</td></tr>
+      <tr><td>Q15 Could become a victim</td><td class="num">3.18</td><td class="num">0.96</td><td class="num">9</td></tr>
+      <tr><td>Q16 Confident in protecting myself</td><td class="num">3.64</td><td class="num">0.79</td><td class="num">12</td></tr>
+    </tbody></table>
+    <p class="keywords">Agree: respondents choosing Agree or Strongly Agree.</p></div>
+  <figure>
+    <img src="images/fig3_item_results.png" alt="Top: item means with one standard deviation error bars for Q1 to Q16. Bottom: number of respondents who agreed with each item.">
+    <figcaption><b>Fig. 3.</b> Item results from Table V. Top: item means with ±1 SD (dotted line = scale midpoint, 3). Bottom: respondents choosing Agree or Strongly Agree. Descriptive only.</figcaption>
+  </figure>
+  <p>Most respondents said they understand manipulation (19 of 22) and that the consequences can be serious (19). Only 9 agreed they could personally become a victim. Ten agreed they sometimes click or respond without careful examination, and only half said they verify requests through another channel.</p>
+
+  <h3>5.3 Scenario responses</h3>
+  <div class="table-wrap"><table>
+    <caption>Table VI. Choices in the three scenarios (n = 22)</caption>
+    <thead><tr><th>Scenario</th><th class="num">Safe</th><th class="num">Engaged</th><th class="num">Unsafe</th></tr></thead>
+    <tbody>
+      <tr><td>University account email</td><td class="num">15</td><td class="num">4</td><td class="num">3</td></tr>
+      <tr><td>Investment advertisement</td><td class="num">12</td><td class="num">6</td><td class="num">4</td></tr>
+      <tr><td>Verification code request</td><td class="num">15</td><td class="num">5</td><td class="num">2</td></tr>
+    </tbody></table></div>
+  <figure>
+    <img src="images/fig4_scenario_choices.png" alt="Clustered bar chart of safe, engaged and unsafe choices in each of the three scenarios.">
+    <figcaption><b>Fig. 4.</b> Choices in Table VI. The response chosen is the basis of the susceptibility score.</figcaption>
+  </figure>
+  <p>Nine respondents (41%) were safe in all three scenarios and 13 (59%) were not. Six (27%) chose at least one clearly unsafe action. The investment advertisement drew the most less safe answers (10 of 22). The mean susceptibility score was 1.50 (SD 1.77, median 1). On experience, 7 had recognised an attempt before acting, 3 realised afterwards, 1 believed they had fallen victim, 7 reported none and 4 were unsure.</p>
+
+  <h3>5.4 Associations</h3>
+  <div class="table-wrap"><table>
+    <caption>Table VII. Spearman correlations with susceptibility (n = 22)</caption>
+    <thead><tr><th>Measure</th><th class="num">ρ</th><th class="num">p</th></tr></thead>
+    <tbody>
+      <tr><td>Self-rated technological knowledge</td><td class="num">−0.53</td><td class="num">0.012</td></tr>
+      <tr><td>Analytical checking</td><td class="num">−0.45</td><td class="num">0.035</td></tr>
+      <tr><td>Perceived severity</td><td class="num">−0.44</td><td class="num">0.039</td></tr>
+      <tr><td>Influence cues</td><td class="num">0.42</td><td class="num">0.050</td></tr>
+      <tr><td>Self-efficacy</td><td class="num">−0.38</td><td class="num">0.080</td></tr>
+      <tr><td>Perceived vulnerability</td><td class="num">0.10</td><td class="num">0.662</td></tr>
+      <tr><td>Intuitive responding</td><td class="num">0.04</td><td class="num">0.874</td></tr>
+    </tbody></table></div>
+  <figure>
+    <img src="images/fig5_spearman_correlations.png" alt="Two horizontal bar charts of Spearman correlations: (a) with susceptibility score, (b) with protective behaviour.">
+    <figcaption><b>Fig. 5.</b> Spearman correlations. (a) Table VII, dependent variable: susceptibility score. (b) Dependent variable: protective behaviour (analytical checking). Dashed lines mark the approximate |ρ| ≈ 0.42 needed for p ≤ 0.05 at n = 22. * p ≤ 0.05.</figcaption>
+  </figure>
+  <p>For protective behaviour, self-efficacy showed a positive association (ρ = 0.54, p = 0.009). Perceived severity (ρ = 0.13, p = 0.556) and vulnerability (ρ = 0.09, p = 0.698) did not.</p>
+  <p class="caution">The checks changed some results. Without the identical-answer respondent, analytical checking (ρ = −0.56) and self-efficacy (ρ = −0.46, p = 0.035) were stronger and influence cues weaker (p = 0.087). Counting only clearly unsafe actions, analytical checking (p = 0.138) and severity (p = 0.470) were no longer significant; knowledge remained (p = 0.013). With more than ten tests, a Bonferroni-adjusted threshold of about 0.004 applies, and no association meets it.</p>
+
+  <h3>5.5 Students and other users</h3>
+  <p>Students (n = 17) and others (n = 5) had similar mean susceptibility (1.53 and 1.40) and protective behaviour (3.63 and 3.67). Mann–Whitney tests found no difference (both p = 1.00). With only five non-students, a real difference could easily be missed.</p>
+  <figure>
+    <img src="images/fig6_students_vs_others.png" alt="Bar charts comparing students and others on mean susceptibility score and mean protective behaviour.">
+    <figcaption><b>Fig. 6.</b> Mean susceptibility score and protective behaviour for students and other users (H8).</figcaption>
+  </figure>
+
+  <h3>5.6 Status of the hypotheses</h3>
+  <div class="table-wrap"><table>
+    <caption>Table VIII. Status of the hypotheses</caption>
+    <thead><tr><th>Hypothesis</th><th>Result in this survey</th></tr></thead>
+    <tbody>
+      <tr><td>H1 intuitive decisions</td><td>Not supported</td></tr>
+      <tr><td>H2 analytical evaluation</td><td>Tentative support; scale reliability low</td></tr>
+      <tr><td>H3 trust and credibility</td><td>Not tested: no suitable item</td></tr>
+      <tr><td>H4 influence cues</td><td>Inconclusive: borderline and sensitive to checks</td></tr>
+      <tr><td>H5 severity, vulnerability</td><td>Not supported, using behaviour in place of motivation</td></tr>
+      <tr><td>H6 self- and response efficacy</td><td>Self-efficacy part consistent; response efficacy not measured</td></tr>
+      <tr><td>H7 response cost</td><td>Not tested: not measured</td></tr>
+      <tr><td>H8 students vs. others</td><td>No difference detected; groups too small</td></tr>
+    </tbody></table></div>
+
+  <h3>5.7 Prior evidence from Kiran et al.</h3>
+  <p>Kiran et al. [3] analysed 1,027 students from seven Pakistani universities (April to December 2022), about 59% female and 75% aged 18 to 22.</p>
+  <div class="table-wrap"><table>
+    <caption>Table IX. PMT predictors of security intention in Kiran et al. [3]</caption>
+    <thead><tr><th rowspan="2">Predictor</th><th colspan="2">Computer</th><th colspan="2">Smartphone</th></tr>
+      <tr><th class="num">β</th><th class="num">p</th><th class="num">β</th><th class="num">p</th></tr></thead>
+    <tbody>
+      <tr><td>Self-efficacy</td><td class="num">0.51</td><td class="num">&lt; 0.001</td><td class="num">0.56</td><td class="num">&lt; 0.001</td></tr>
+      <tr><td>Response efficacy</td><td class="num">0.22</td><td class="num">&lt; 0.001</td><td class="num">0.20</td><td class="num">&lt; 0.001</td></tr>
+      <tr><td>Threat severity</td><td class="num">0.14</td><td class="num">&lt; 0.001</td><td class="num">0.10</td><td class="num">&lt; 0.001</td></tr>
+      <tr><td>Threat vulnerability</td><td class="num">0.05</td><td class="num">0.08</td><td class="num">0.06</td><td class="num">0.07</td></tr>
+      <tr><td>Response cost</td><td class="num">−0.04</td><td class="num">0.14</td><td class="num">−0.03</td><td class="num">0.22</td></tr>
+    </tbody></table></div>
+  <figure>
+    <img src="images/fig7_kiran_pmt_predictors.png" alt="Clustered bar chart of standardised coefficients for five PMT predictors, for computer and smartphone security intention.">
+    <figcaption><b>Fig. 7.</b> Table IX as a chart. Threat vulnerability and response cost were not significant (p &gt; 0.05).</figcaption>
+  </figure>
+  <p>Intention predicted computer security behaviour (β = 0.59) and smartphone security behaviour (β = 0.53) but explained only about 17% and 13% of their variance. Predictive accuracy averaged 71% for computer and 62% for smartphone security behaviour.</p>
+</section>
+
+<section id="discussion">
+  <h2>6. Discussion</h2>
+  <h3>6.1 Awareness and action</h3>
+  <p>Nineteen respondents said they understand how attackers manipulate people, yet 13 chose at least one action that was not safe. A composite of the awareness items was not significantly related to susceptibility (ρ = −0.13), though it had very low reliability (α = 0.16). Kiran et al. found a related gap: intention explained little of reported security behaviour. Both studies caution against treating awareness or intention as proof of safe behaviour.</p>
+  <h3>6.2 Dual Process Theory</h3>
+  <p>More analytical checking went with safer actions, which fits H2 and Kahneman's account of slower thinking [6]. Admitting to quick or careless responses was unrelated to susceptibility, so H1 was not supported. One possible reason is that careful people are more willing to admit occasional haste; the survey cannot test this. The checking scale had low reliability, and the H2 result weakened under strict scoring.</p>
+  <h3>6.3 Trust and persuasion</h3>
+  <p>There was no direct measure of trust or credibility, so IDT [7] remains untested. Authority and social proof drew agreement from more than half of respondents, while only 6 agreed that expiring offers pressure them. The link between influence cues and susceptibility was borderline: in the direction Cialdini's principles predict [9], but not firm evidence. The investment scenario, which relied on social proof, drew the most less safe answers, though the scenarios differ in several ways.</p>
+  <h3>6.4 Protection Motivation Theory</h3>
+  <p>Self-efficacy went with more protective behaviour, agreeing in direction with Kiran et al., where it was the strongest predictor. Severity was rated high and went with lower susceptibility, though not under strict scoring. Vulnerability was unrelated to either outcome, resembling its non-significant effect in Kiran et al. Self-efficacy and analytical checking both come from self-reports on similar statements, so part of their association may reflect how people describe themselves. Confidence is not accuracy, so awareness work should build verification skill along with confidence.</p>
+  <h3>6.5 Technological knowledge</h3>
+  <p>Self-rated knowledge had the most stable association with lower susceptibility across the checks. No hypothesis predicted it, it is a single self-rating and it does not survive correction for multiple testing. It is best treated as a lead for a larger study.</p>
+  <h3>6.6 Comparison with Kiran et al.</h3>
+  <div class="table-wrap"><table>
+    <caption>Table X. Kiran et al. compared with the present study</caption>
+    <thead><tr><th>Aspect</th><th>Kiran et al. [3]</th><th>Present study</th></tr></thead>
+    <tbody>
+      <tr><td>Focus</td><td>Device security behaviour</td><td>Susceptibility to social engineering</td></tr>
+      <tr><td>Theory</td><td>PMT</td><td>DPT, PMT and part of Cialdini</td></tr>
+      <tr><td>Sample</td><td>1,027 students</td><td>22 adults, 17 of them students</td></tr>
+      <tr><td>Scale</td><td>Seven-point PMT items</td><td>Five-point items and scenarios</td></tr>
+      <tr><td>Analysis</td><td>SEM and machine learning</td><td>Correlations and group tests</td></tr>
+    </tbody></table></div>
+  <p>Agreement between the studies should not be read as replication. The samples, measures and outcomes differ, and with 22 responses only correlations around 0.42 or above can reach the 0.05 level.</p>
+</section>
+
+<section id="conclusion">
+  <h2>7. Recommendations, limitations and conclusion</h2>
+  <h3>7.1 Recommendations (preliminary)</h3>
+  <ul>
+    <li><b>Individuals:</b> verify unusual requests through a separate channel, do not reply to suspicious senders and never share verification codes.</li>
+    <li><b>Universities:</b> use realistic scenarios, including investment offers and account-suspension emails, and let students practise the safe action.</li>
+    <li><b>Organisations and financial institutions:</b> set clear procedures for checking unusual requests and make genuine messages easy to tell from fraudulent ones.</li>
+    <li><b>Awareness campaigns:</b> show that popularity claims can be faked and that asking a suspicious sender for reasons still keeps the conversation open.</li>
+  </ul>
+  <h3>7.2 Limitations</h3>
+  <p>The sample of 22 is far below the target and was not random, so results cannot be generalised to Pakistani internet users. Most respondents were students aged 18 to 24. Analytical checking and influence cues had low reliability, and severity and vulnerability were single items. IDT, response efficacy and response cost were not measured. Scenario answers show intended rather than observed behaviour, and the cross-sectional design cannot show cause.</p>
+  <h3>7.3 Future research</h3>
+  <p>A later round should reach at least 100 to 160 responses with more non-students, add items on trust, familiarity, response efficacy, response cost and the remaining influence principles, and pilot the revised scales before applying regression and factor analysis.</p>
+  <h3>7.4 Conclusion</h3>
+  <p>In a small survey of 22 adults, mostly students, 9 chose safely in all three scam scenarios. Technological knowledge, analytical checking and perceived severity went with lower susceptibility, and self-efficacy went with more protective behaviour. These are exploratory signals, not confirmed effects. They agree in part with evidence from 1,027 students on the role of self-efficacy [3]. A larger study with fuller measures is needed.</p>
+</section>
+
+<section id="appendix">
+  <h2>Appendix: survey scenarios</h2>
+  <p>The 16 attitude items (Q1–Q16, five-point scale) are listed in Table V. Background questions were age group (18–24, 25–34, 35–44), status (Student, Employed, Unemployed) and technological knowledge (1 to 5). Each scenario asked, "What would you most likely do?"</p>
+  <details>
+    <summary>S1. University account email</summary>
+    <p>An email from your university's IT department says your account will be suspended within 30 minutes unless you verify your login credentials through a link.</p>
+    <ul><li>Contact IT through official contact details: 0 (safe)</li><li>Ignore and report the email: 0 (safe)</li><li>Reply to confirm legitimacy: 1 (engaged)</li><li>Click the link and provide credentials: 2 (unsafe)</li></ul>
+  </details>
+  <details>
+    <summary>S2. Investment advertisement</summary>
+    <p>An online advertisement claims thousands of people have already earned money and urges you to register immediately.</p>
+    <ul><li>Ignore the advertisement: 0 (safe)</li><li>Research the company: 1 (engaged)</li><li>Ask friends or family: 1 (engaged)</li><li>Register because many people appear to be participating: 2 (unsafe)</li></ul>
+  </details>
+  <details>
+    <summary>S3. Verification code request</summary>
+    <p>Someone claiming to be a colleague or friend asks you to send a verification code that just arrived on your phone.</p>
+    <ul><li>Refuse to share the code: 0 (safe)</li><li>Verify identity through another channel: 0 (safe)</li><li>Ask why they need the code: 1 (engaged)</li><li>Send the code because I recognise the name: 2 (unsafe)</li></ul>
+  </details>
+  <details>
+    <summary>E1. Experience</summary>
+    <p>"Have you ever encountered or experienced a suspected social engineering attempt?" Options: Yes and recognised it before acting (7); Yes but realised afterwards (3); Yes and believe I fell victim (1); No (7); Not sure (4).</p>
+  </details>
+</section>
+
+<section id="references">
+  <h2>References</h2>
+  <ol class="refs">
+    <li>R. Montañez, E. Golob, and S. Xu, "Human cognition through the lens of social engineering cyberattacks," <i>Front. Psychol.</i>, vol. 11, Art. no. 1755, 2020, doi: 10.3389/fpsyg.2020.01755.</li>
+    <li>P. Wang and P. Lutchkus, "Psychological tactics of phishing emails," <i>Issues Inf. Syst.</i>, vol. 24, no. 2, pp. 71–83, 2023, doi: 10.48009/2_iis_2023_107.</li>
+    <li>U. Kiran, N. F. Khan, H. Murtaza, A. Farooq, and H. Pirkkalainen, "Explanatory and predictive modeling of cybersecurity behaviors using protection motivation theory," <i>Comput. Secur.</i>, vol. 149, Art. no. 104204, 2025, doi: 10.1016/j.cose.2024.104204.</li>
+    <li>N. F. Khan, N. Ikram, S. Saleem, and S. Zafar, "Cyber-security and risky behaviors in a developing country context: A Pakistani perspective," <i>Secur. J.</i>, 2022.</li>
+    <li>N. F. Khan, N. Ikram, and S. Saleem, "Digital divide and socioeconomic differences in smartphone information security behaviour among university students: Empirical evidence from Pakistan," <i>Int. J. Mobile Commun.</i>, vol. 22, no. 1, pp. 1–24, 2023.</li>
+    <li>D. Kahneman, <i>Thinking, Fast and Slow</i>. New York, NY, USA: Farrar, Straus and Giroux, 2011.</li>
+    <li>D. B. Buller and J. K. Burgoon, "Interpersonal deception theory," <i>Commun. Theory</i>, vol. 6, no. 3, pp. 203–242, 1996, doi: 10.1111/j.1468-2885.1996.tb00127.x.</li>
+    <li>A. Vrij, M. Hartwig, and P. A. Granhag, "Reading lies: Nonverbal communication and deception," <i>Annu. Rev. Psychol.</i>, vol. 70, pp. 295–317, 2019, doi: 10.1146/annurev-psych-010418-103135.</li>
+    <li>R. B. Cialdini, <i>Influence: Science and Practice</i>, 5th ed. Boston, MA, USA: Pearson, 2009.</li>
+    <li>R. W. Rogers, "A protection motivation theory of fear appeals and attitude change," <i>J. Psychol.</i>, vol. 91, no. 1, pp. 93–114, 1975, doi: 10.1080/00223980.1975.9915803.</li>
+    <li>D. L. Floyd, S. Prentice-Dunn, and R. W. Rogers, "A meta-analysis of research on protection motivation theory," <i>J. Appl. Soc. Psychol.</i>, vol. 30, no. 2, pp. 407–429, 2000, doi: 10.1111/j.1559-1816.2000.tb02323.x.</li>
+    <li>S. Kausar and A. R. Laghari, "Social engineering attacks in Pakistan: Analyzing the weakest link in cyber security," <i>J. Dev. Soc. Sci.</i>, vol. 6, no. 1, pp. 364–374, 2025, doi: 10.47205/jdss.2025(6-I)32.</li>
+    <li>A. Zahir and H. Mehmood, "Social engineering attacks: Human factors in cyber defense," <i>Multidiscip. Res. Comput. Inf. Syst.</i>, vol. 5, no. 6, 2025, doi: 10.71465/mrcis113.</li>
+  </ol>
+</section>
+
+<footer>Bahria University E-8, Islamabad · Department of Computer Science · Section 4-A · Survey data collected 2–12 December 2026 (n = 22). Exploratory findings only.</footer>
+</main>
+</div>
+</body>
+</html>
